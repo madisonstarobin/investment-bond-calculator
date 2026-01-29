@@ -1,5 +1,9 @@
 # **Investment & Bond Calculator (Python Project)**
 
+`https://img.shields.io/badge/Python-3.x-blue`
+`https://img.shields.io/badge/Status-Complete-brightgreen`
+`https://img.shields.io/badge/Level-Beginner-lightgrey`
+
 This project is a beginner‑friendly Python program that allows a user to calculate either:
 
 - **Investment growth** (simple or compound interest), or  
@@ -21,13 +25,20 @@ The program uses user input, conditional logic, and mathematical formulas to pro
 
 ---
 
-## **Skills Demonstrated**
-- Python variables and data types  
-- Input handling and sanitization  
-- Conditional logic (`if`, `elif`, `else`)  
-- Mathematical formulas in Python  
-- Using the `math` module  
-- Clean, readable code structure  
+## **Technologies Used**
+- **Python 3**
+- **math module** (for exponent calculations)
+- **Command‑line interface (CLI)**
+
+---
+
+## **Project Structure**
+```
+investment-bond-calculator/
+│
+├── finance_calculator.py   # Main program file
+└── README.md               # Project documentation
+```
 
 ---
 
@@ -61,4 +72,23 @@ Enter either "investment" or "bond":
 - How to convert messy user input into clean numeric values  
 - How to apply real‑world financial formulas in code  
 - How to write readable, maintainable Python logic  
+- How to sanitize and validate user input  
+- How to format output for clarity  
+
+---
+
+## **Future Improvements**
+These are enhancements I may add later as my skills grow:
+
+- Add error handling for invalid numeric input  
+- Add support for monthly investment contributions  
+- Add a graphical interface (GUI)  
+- Add unit tests for formula validation  
+- Add currency formatting with locale support  
+
+---
+
+## **Author**
+**Madison Starobin**  
+Aspiring cybersecurity professional building strong foundations in Python, logic, and problem‑solving.
 
